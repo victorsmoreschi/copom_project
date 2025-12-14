@@ -43,4 +43,4 @@ Before submitting a PR:
 
 ---
 
-**Thank you for contributing! 🙏**
+**Thank you for contributing!**
